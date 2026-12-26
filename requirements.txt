@@ -1,0 +1,7 @@
+numpy>=1.22
+scipy>=1.9
+Pillow>=9
+PyQt6>=6.4
+pyqtgraph>=0.13.1
+matplotlib>=3.5
+pyvisa
