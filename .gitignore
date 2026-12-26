@@ -54,3 +54,6 @@ common/
 *.yaml
 *.toml
 !Python/pyproject.toml
+
+.local/
+!docs/images/*.png
